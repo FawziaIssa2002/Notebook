@@ -1,0 +1,205 @@
+.App {
+  width: 100%;
+  max-width: 600px;
+  padding: 2rem 1rem;
+  font-family: sans-serif;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+}
+body.dark {
+  --note-bg: #191717;
+  --icon-color: #ffffff;
+}
+
+body.light {
+  --note-bg: #ffffff;
+  --icon-color: #5c5c5c;
+}
+
+body.dark {
+  background-color: #19191b;
+  color: #f0f0f0;
+}
+
+body.light {
+  background-color: #f5f5f5;
+  color: #1e1e1e;
+}
+
+.toggle-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background-color: transparent;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #19191b;
+  direction: inherit;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.hed {
+  color: #afadad;
+  font-size: 200%;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+
+.note-form {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+
+.note-form input {
+  width: 100%;
+  max-width: 70%;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.note-form button {
+  padding: 0.5rem 1rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.note-form button:hover {
+  background-color: #0056b3;
+}
+
+.note-list {
+  width: 150%;
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.note-item {
+  width: 100%;
+  background: var(--note-bg, #191717);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s ease;
+}
+
+
+.note-buttons button {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  margin-left: 0.5rem;
+  cursor: pointer;
+}
+
+.note-buttons button:hover {
+  transform: scale(1.2);
+}
+.cancel-btn {
+  margin-left: 1%;
+  padding: 0.5rem 1rem;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.cancel-btn:hover {
+  background-color: #c82333;
+}
+
+.updabutten {
+  color: var(--icon-color);
+}
+.deletbutten {
+  color: var(--icon-color);
+}
+.deletbutten:hover{
+  color: #ff011b;
+}
+.updabutten:hover {
+  color: #565918;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+@media (max-width: 500px) {
+  .App {
+    width: 95%;
+    padding: 1rem 0.5rem;
+  }
+
+  .note-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .note-form input {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .note-form button,
+  .cancel-btn {
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+
+  .note-list {
+    width: 100%; 
+    align-items: stretch;
+  }
+
+  .note-item {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .note-buttons {
+    margin-top: 0.5rem;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .note-buttons button {
+    font-size: 1.4rem;
+  }
+}
+
+
